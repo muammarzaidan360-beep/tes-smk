@@ -57,26 +57,33 @@ Selamat datang di tahap seleksi teknis magang. Pada tes ini, Anda diminta memban
 
 *Silakan ganti informasi di bawah ini sebelum mengumpulkan link repository:*
 
-* **Nama Lengkap:** [Isi Nama Anda]
-* **Asal Sekolah:** [Isi Nama Sekolah]
+* **Nama Lengkap:** [Muammar Athallahrik Zaidan]
+* **Asal Sekolah:** [SMK Bahrul Ulum]
 * **Cara Instalasi Tambahan (jika ada):**
-  
-  ```bash
-  # Tuliskan perintah jika ada langkah khusus (misal: npm install && npm run build)
 
+  ```bash
+  cd laravel
+  composer install
+  cp .env.example .env
+  php artisan key:generate
+  php artisan storage:link
+  php artisan migrate --seed
+  php artisan serve
+  ```
+
+  > Catatan: Project Laravel berada di folder `laravel/`. Default `.env.example` menggunakan SQLite agar mudah dijalankan. Untuk menggunakan MySQL, sesuaikan `DB_CONNECTION`, `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME`, dan `DB_PASSWORD` di `.env`.
 
 * **Akun Demo Login:**
-* **Admin:** `email@contoh.com` | Password: `password`
-* **Kasir:** `kasir@contoh.com` | Password: `password`
-
+  * **Admin:** `admin@contoh.com` | Password: `password`
+  * **Kasir:** `kasir@contoh.com` | Password: `password`
 
 * **Daftar Fitur yang Berhasil Diselesaikan:**
-* [ ] Autentikasi & Role Admin/Kasir
-* [ ] CRUD Kategori & Produk
-* [ ] Transaksi Multi-Item & Pengurangan Stok Otomatis
-* [ ] Laporan Ringkas
-* [ ] *(Bonus)* DB Transaction
-* [ ] *(Bonus)* Audit Log Kartu Stok
-* [ ] *(Bonus)* REST API / Vue.js
+  * [x] Autentikasi & Role Admin/Kasir
+  * [x] CRUD Kategori & Produk
+  * [x] Transaksi Multi-Item & Pengurangan Stok Otomatis
+  * [x] Laporan Ringkas
+  * [x] *(Bonus)* DB Transaction
+  * [x] *(Bonus)* Audit Log Kartu Stok
+  * [x] *(Bonus)* REST API / Vue.js (AJAX)
 
 ---
